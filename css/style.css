@@ -1,0 +1,377 @@
+body {
+	margin:0;
+	padding:0;
+	font-family: "Roboto", sans-serif;
+}
+
+ul{
+	list-style:none;
+	margin:0;
+	padding:0;
+}
+
+a{
+    text-decoration:none;
+}
+
+/* TopBar Section Css Starts */
+
+.topbar{
+
+	background-color:#072044;
+	padding:10px 80px;
+	display:flex;
+	justify-content:space-between;
+	align-items:center;
+}
+
+.contact-details a, .social-media a {
+	color:#fff;
+	font-size:16px;	
+}
+
+.contact-details ul, .social-media ul {
+	display:flex;
+	align-items:center;
+}
+
+.contact-details ul li, .social-media ul li {
+	padding-right:20px;
+}
+
+.contact-details ul li a span{
+	padding-right:10px;
+}
+
+.social-media{
+	display:flex;
+}
+.social-media button{
+	background-color: blue;
+	border:none;
+	padding: 8px 14px;
+	color: #fff;
+	margin-left:10px;
+	border-radius:4px;
+}
+
+.social-media ul{
+	border-right:1px solid #fff;
+}
+
+/*Header Section CSS start*/ 
+
+.header {
+	padding:10px 80px;
+	display:flex;
+	justify-content:space-between;
+	align-content:center;
+}
+
+.navbar ul{
+	display:flex;
+}
+
+.navbar ul li{
+	padding:10px;	
+}
+
+.navbar ul li a{
+	color:#000;
+	font-weight:500;
+	font-size:10px;
+}
+
+.navbar ul li a:hover{
+	color:blue;
+}
+
+/*  Header Section CSS ends */
+
+
+/* Banner Section CSS starts */
+
+.banner {
+	background-image:url(https://www.channelconnect.nl/wp-content/uploads/2022/06/AI-stock-800x450.jpg);
+	width:100%;
+	height:450px;
+	background-repeat:no-repeat;
+	background-size:cover;
+	background-position:center;
+	position:relative;
+	display:flex;
+	justify-content:center;
+	align-items:center;
+	text-align:center;
+}
+
+.banner::before {
+	content: '';
+	position: absolute;
+	width: 100%;
+	height: 100%;
+	background-color: #000;
+	opacity: 0.3;
+}
+
+.banner-content {
+	position: absolute;
+}
+
+.banner-content h2 {
+	color:#fff;
+	font-size:40px;
+}
+
+.banner-content h2 span{
+	color:#2cabe1;
+}
+
+.banner-content p {
+	color:#fff;
+	width:100%;
+	max-width:400px;
+	margin:0px auto;
+}
+
+.banner-content .btn-one{
+	background-color: #2cabe1;
+	padding: 10px 18px;
+	border: none;
+	color: #fff;
+	margin-top: 20px;
+	border-radius: 6px;
+}
+
+.banner-content .btn-two {
+	background-color: transparent;
+	padding: 10px 18px;
+	border:1px solid #fff;
+	color: #fff;
+	margin-top:20px;
+	border-radius: 6px;
+}
+
+/*Banner Section CSS Ends */
+
+/* About us Section CSS starts */
+
+.about-us{
+	padding:30px 80px;
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	column-gap: 40px;
+}
+
+.about-content h2 {
+	font-size: 40px;
+}
+
+.about-content p {
+	font-size: 16px;
+}
+
+.about-content a{
+	background-color:#2cabe1;
+	color: #fff;
+	padding: 10px 18px;
+	border-radius: 6px;
+}
+
+/* About us Section CSS ends */
+
+
+
+/* Course Section CSS Starts */
+
+
+.courses{
+    background-color: #d2d2d2;
+    padding: 30px 80px;    
+}
+.courses h2{
+	text-align: center;
+}
+.courses p{
+	text-align: center;
+	width: 100%;
+	max-width: 500px;
+	margin: 0 auto;
+}
+.all-courses{
+	display: grid;
+	grid-template-columns: 1fr 1fr 1fr;
+	row-gap:30px;
+	column-gap: 30px;
+	padding-top: 30px;
+    }
+.course-card{
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px #616161;
+}
+.course-card .card-body{
+	padding: 20px;
+}
+    .course-card .card-body p{
+	text-align: left;
+	width: 100%;
+	max-width: 100%;
+}
+.ernoll-btn button{
+    float:right;
+    background-color: #2cabe3;
+    color:#fff;
+    border-radius: 6px;
+    padding: 8px 18px;
+    border: none;
+    margin-bottom: 30px;
+    }
+.course-card img{
+	width:100%;
+	height:230px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+/* Course Section CSS Ends */
+
+
+/* Register form */
+
+  }
+.Register-content{
+    background-image:url("https://plantensive.com/wp-content/uploads/2020/05/corporate-training.jpg"); background-position:center center  ; background-size:cover;
+    height: 100vh;
+    border: 1px solid white;
+}
+
+
+.Form-details{
+    width: 40%;
+    height: 620px;
+    padding: 10px 30px;
+    margin-top: 50px;
+    margin-left: 250px;
+    background-color:rgba(255, 255, 255, 0.1);
+}
+.Form-details h3{
+    
+    color: white; 
+    font-size: 30px;
+    margin: 0;
+}
+.Form-details span{
+    color: #2cabe3;
+}
+.Form-details p{
+    width: 100%;
+    max-width: 500px;
+    color: white;
+    margin: 10px auto;
+    line-height: 1.5;
+}
+form{ 
+    border: 1 px solid white;
+    padding-top: 40px;
+}
+
+ input[type=text]{
+    width: 100%;
+    background-color: transparent;
+    color: white;
+    padding: 8px;
+    margin-bottom: 8px;
+    border-radius: 10px;
+    border: 1px solid white;
+    margin-top: 15px;
+    margin-bottom: 20px;
+
+    font-size: 18px;
+    
+}
+.Form-details ::placeholder {
+    color: white;
+}
+.input {
+    display: inline-block;
+    width: 46%;
+    background-color: transparent; 
+    color: white;
+    padding: 8px;
+    margin-bottom: 8px;
+    border-radius: 10px;
+    border: 1px solid white;
+    font-size: 18px;
+    margin-bottom: 20px;
+    justify-content: space-between;
+  }
+  
+  .spaced-input {
+    margin-left: 30px;
+  }
+  
+.textarea{
+    width: 100%;
+    background-color: transparent;
+    color: white;
+    padding: 8px;
+    margin-bottom: 8px;
+    border-radius: 10px;
+    border: 1px solid white;
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+.select{
+    width: 100%;
+    background-color: transparent;
+    padding: 8px;
+    margin-bottom: 8px;
+    border-radius: 10px;
+    border: 1px solid white;
+    font-size: 18px;
+    margin-bottom: 40px;
+     
+}
+.Option_color {
+    color: white;
+     
+  }
+  .option{
+    color: black;
+  }
+ 
+.check {
+    
+    width: 10px;
+}
+.Form-details label{
+    color: white;
+}
+.Form-details label:hover{
+     color: #2cabe3;
+     transition: all 0.5s ease-in-out;
+}
+.btn-Enq{
+    background-color: #2cabe3;
+    color: white;
+    padding:12px 24px;
+    border-radius: 4px;
+    margin-top: 15px;
+    border: none;
+    display: block;
+    font-size: 16px;
+
+}
+input:focus {
+    outline: none;
+}
+textarea:focus {
+    outline: none;
+}
+select:focus {
+    outline: none;
+}
+
+
+/* Register form CSs ends */ 

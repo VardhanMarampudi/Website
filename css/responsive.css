@@ -1,0 +1,63 @@
+@media only screen and (max-width:767px) {
+	
+	/* TopBar Section Css Starts */
+	
+	.topbar {
+		padding: 10px 20px;
+		flex-direction: column;
+	
+	}
+	
+	.social-media {
+		flex-direction:16px;
+	}
+
+/* header section  CSS Start*/
+
+
+	.header { 
+		padding: 10px 20px; 
+		flex-direction: column;
+	}
+
+	.navbar ul { 
+		flex-wrap: wrap; 
+		justify-content: center; 
+	}
+
+	.navbar ul li { 
+		padding-top: 10px;
+	}
+
+	.about-us {
+		padding: 30px 20px;
+		grid-template-columns: 1fr;
+		row-gap:30px;
+	}
+	
+	.course {
+		padding:30px 20px;
+	}
+
+	.all-courses {
+		grid-template-columns:1fr;
+	}
+	
+}
+
+@media only screen and (min-width:769px) and (max-width:1024px) {
+	.about-us {
+		padding: 30px 30px;
+		flex-direction: column;
+	}
+	.about-img{
+		padding-top:40px;
+	}
+	.all-courses {
+	grid-template-columns:1fr 1fr;
+	}
+
+
+
+
+}
